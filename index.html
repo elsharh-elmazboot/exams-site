@@ -188,90 +188,90 @@ main > * + * { margin-top: 18px; }
 .exam-audio-hint { color: #6f6455; }
 .exam-audio-reset { color: #7a5c2e; }
 
-/* ===== كحلي وذهبي ===== */
+/* ===== رترو جورنال ===== */
 :root:root {
-  --ds-page: #0a1018;
-  --ds-raised: #121a26;
-  --ds-card: #111a28;
-  --ds-ink: #eef1f7;
-  --ds-ink-2: #9aa4b6;
-  --ds-ink-4: #6b7488;
-  --ds-hairline: rgba(212, 175, 55, .22);
-  --ds-teal: #d4af37;
-  --ds-red: #e8836b;
+  --ds-page: #f0e5c8;
+  --ds-raised: #ece0c0;
+  --ds-card: transparent;
+  --ds-ink: #241f16;
+  --ds-ink-2: #4a4130;
+  --ds-ink-4: #7d7156;
+  --ds-hairline: rgba(36, 31, 22, .45);
+  --ds-teal: #7a2a12;
+  --ds-red: #a8321e;
 }
 body {
-  background: radial-gradient(120% 60% at 50% -10%, #1b2a44 0%, #0e1626 45%, #090e17 100%) fixed, #090e17;
-  color: #eef1f7;
+  background: #f0e5c8 radial-gradient(rgba(120, 95, 50, .10) 1px, transparent 1px) 0 0 / 5px 5px;
+  color: #241f16;
   font-family: "Noto Kufi Arabic", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
-.file-title, h1 { font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; color: #e3c37a; font-size: 30px; line-height: 1.25; font-weight: 700; }
-h2 { font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; color: #e3c37a; font-size: 21px; font-weight: 700; }
-h3 { color: #e9d9b4; }
-.file-card { background: linear-gradient(180deg, #121b2b 0%, #0f1826 100%); border: 1px solid rgba(212, 175, 55, .18); border-radius: 20px; color: #eef1f7; }
+.file-card { background: transparent; border: 3px double #241f16; border-radius: 0; }
+.file-title, h1 { font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; color: #241f16; font-size: 32px; line-height: 1.18; font-weight: 700; }
+h2 { font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; color: #241f16; font-size: 16px; font-weight: 700; letter-spacing: 2px; border-top: 1px solid #241f16; border-bottom: 1px solid #241f16; padding: 6px 0; text-align: center; }
+h3 { font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; color: #241f16; }
 
-/* الكروت */
-.exam-card { background: #111a28; border: 1px solid rgba(212, 175, 55, .16); border-radius: 16px; box-shadow: none; color: #eef1f7; }
-.exam-card:hover { border-color: rgba(212, 175, 55, .45); }
-.exam-card-name { font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; color: #f2ead8; font-size: 19px; font-weight: 700; }
-.exam-card-meta { color: #8d97ab; font-size: 12.5px; }
-.exam-card.is-soon { background: #0d1624; color: #8d97ab; border-color: rgba(212, 175, 55, .1); }
-.exam-card.is-done { border-color: rgba(212, 175, 55, .5); }
-.exam-card.is-missed { background: #1a1520; border-color: #c9a86a; }
-.exam-card.is-missed .exam-card-name { color: #e3c37a; }
-.exam-card-done, .exam-card-score { color: #e3c37a; }
-.exam-list-subjects > li > .exam-card::before { background: rgba(212, 175, 55, .14); color: #e3c37a; border: 1px solid rgba(212, 175, 55, .3); }
+/* العناصر: مفيش كروت ولا ظلال، خطوط رفيعة بس */
+.exam-card { background: transparent; border: 0; border-bottom: 1px solid rgba(36, 31, 22, .45); border-radius: 0; box-shadow: none; color: #241f16; padding: 14px 2px 13px; }
+.exam-card:hover { border-bottom-color: #241f16; }
+.exam-card-name { font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; color: #241f16; font-size: 20px; font-weight: 700; }
+.exam-card-meta { color: #7a2a12; font-size: 12px; letter-spacing: 1px; font-weight: 600; }
+.exam-card.is-soon { background: transparent; color: #7d7156; }
+.exam-card.is-done { border-bottom-color: #241f16; }
+.exam-card.is-missed { background: transparent; border-bottom-color: #a8321e; }
+.exam-card.is-missed .exam-card-name { color: #a8321e; }
+.exam-card-done, .exam-card-score { color: #7a2a12; }
+.exam-list-subjects > li > .exam-card::before { background: transparent; border: 0; color: #7a2a12; font-family: "Noto Naskh Arabic", Georgia, serif; font-size: 15px; font-weight: 700; width: 20px; height: 20px; line-height: 20px; top: 17px; }
 
 /* الرئيسية */
-.hd-hero { text-align: center; margin: 6px 0 20px; }
-.hd-kicker { margin: 0 0 6px; font-size: 13px; color: #8d97ab; }
-.hd-title { margin: 0; font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; font-size: 40px; line-height: 1.15; font-weight: 700; color: #e3c37a; text-shadow: 0 2px 18px rgba(212, 175, 55, .18); }
-.hd-sub { margin: 8px 0 0; font-size: 12.5px; color: #98a2b5; }
-.hd-note { background: #0f1826; border: 1px solid rgba(212, 175, 55, .35); border-radius: 18px; padding: 16px 18px; }
-.hd-note h3 { margin: 0 0 10px; font-size: 16px; font-weight: 700; color: #e3c37a; text-align: right !important; }
-.hd-note p { margin: 0 0 10px; font-size: 13.5px; line-height: 1.95; color: #c8d0de; text-align: right !important; }
+.hd-hero { text-align: center; margin: 6px 0 18px; }
+.hd-kicker { margin: 0 0 6px; font-size: 12px; letter-spacing: 2px; color: #7a2a12; }
+.hd-title { margin: 0; font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; font-size: 40px; line-height: 1.15; font-weight: 700; color: #241f16; }
+.hd-sub { margin: 8px 0 0; font-size: 12px; letter-spacing: .5px; color: #4a4130; }
+.hd-note { background: transparent; border: 0; border-top: 3px double #241f16; border-bottom: 1px solid #241f16; border-radius: 0; padding: 14px 2px; }
+.hd-note h3 { margin: 0 0 10px; font-size: 17px; font-weight: 700; color: #241f16; text-align: right !important; }
+.hd-note p { margin: 0 0 10px; font-size: 13.5px; line-height: 1.95; color: #3a3327; text-align: right !important; }
 .hd-note p:last-child { margin-bottom: 0; }
-.hd-sec { margin: 4px 0 0; font-size: 15px; font-weight: 600; color: #9aa4b6; }
+.hd-sec { margin: 4px 0 0; }
 .hd-list { margin-top: 0; }
 
-/* صفحات المادة والنماذج */
-.exam-lead, .exam-note { color: #9aa4b6; }
-.exam-bar { color: #8d97ab; }
-.exam-model { color: #e3c37a; }
-.exam-quit { color: #9aa4b6; }
-.exam-back a, .exam-backbtn { color: #9aa4b6; }
-.exam-backbtn:hover { color: #e3c37a; }
-.exam-progress { background: rgba(255, 255, 255, .08); }
-.exam-progress span { background: linear-gradient(90deg, #e8c66a, #c9a24a); }
-.exam-q { color: #f4f1e8; }
-.exam-opt { background: #0f1826; border: 1px solid rgba(212, 175, 55, .2); border-radius: 12px; color: #e8ecf5; }
-.exam-opt[aria-pressed="true"] { border-color: #d4af37; box-shadow: inset 0 0 0 1px #d4af37; background: rgba(212, 175, 55, .12); }
-.exam-btn { background: #0f1826; border: 1px solid rgba(212, 175, 55, .3); border-radius: 12px; color: #e8ecf5; }
-.exam-btn.is-primary { background: linear-gradient(180deg, #f0d391 0%, #d8ad4e 100%); border-color: #d8ad4e; color: #141c2a; font-weight: 800; }
-.exam-btn:disabled { color: #5f6878; }
-.exam-warn { color: #f0a58f; }
-.exam-score { color: #e3c37a; font-weight: 700; }
-.exam-review li { border-top: 1px solid rgba(212, 175, 55, .18); }
-.exam-tag { color: #e8836b; }
-.exam-tag.is-answer, .exam-review li.is-ok .exam-tag { color: #7fd6a8; }
-.exam-why { color: #a9b3c4; }
-.exam-line { color: #dfe5ee; }
+/* صفحة المادة والنموذج */
+.exam-lead, .exam-note { color: #4a4130; }
+.exam-bar { color: #4a4130; }
+.exam-model { color: #7a2a12; font-weight: 700; }
+.exam-quit { color: #4a4130; }
+.exam-back a, .exam-backbtn { color: #4a4130; }
+.exam-backbtn:hover { color: #7a2a12; }
+.exam-progress { height: 2px; background: rgba(36, 31, 22, .18); border-radius: 0; }
+.exam-progress span { background: #7a2a12; }
+.exam-q { color: #241f16; font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; font-size: 19px; }
+.exam-opt { background: transparent; border: 1px solid rgba(36, 31, 22, .35); border-radius: 0; color: #241f16; }
+.exam-opt[aria-pressed="true"] { border-color: #241f16; box-shadow: inset 0 0 0 1.5px #241f16; background: rgba(36, 31, 22, .07); }
+.exam-btn { background: transparent; border: 1px solid #241f16; border-radius: 0; color: #241f16; }
+.exam-btn.is-primary { background: #241f16; border-color: #241f16; color: #f0e5c8; font-weight: 700; }
+.exam-btn:disabled { color: #9a8f79; border-color: rgba(36, 31, 22, .25); }
+.exam-warn { color: #a8321e; }
+.exam-score { font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; color: #241f16; font-size: 38px; font-weight: 700; }
+.exam-review li { border-top: 1px solid rgba(36, 31, 22, .4); }
+.exam-line { color: #241f16; }
+.exam-tag { color: #a8321e; font-weight: 700; }
+.exam-tag.is-answer, .exam-review li.is-ok .exam-tag { color: #1f6b4a; }
+.exam-why { color: #4a4130; }
 
 /* الوحدات */
-.unit-badge { color: #e3c37a; background: rgba(212, 175, 55, .12); }
-.unit-count { color: #8d97ab; }
-.unit-summary { background: #0f1826; border-color: rgba(212, 175, 55, .18); }
-.exam-summary-line { color: #dfe5ee; }
-.unit-sheet { border-color: rgba(212, 175, 55, .25); box-shadow: 0 2px 14px rgba(0, 0, 0, .4); }
-.unit-sheet-hint { color: #8d97ab; }
-.unit-text summary { color: #e3c37a; }
+.unit-badge { color: #7a2a12; background: transparent; border: 1px solid rgba(122, 42, 18, .5); border-radius: 0; padding: 2px 8px; }
+.unit-count { color: #7d7156; }
+.unit-summary { background: transparent; border: 1px solid rgba(36, 31, 22, .3); border-radius: 0; }
+.exam-summary-line { color: #241f16; }
+.unit-sheet { border: 1px solid rgba(36, 31, 22, .35); border-radius: 0; box-shadow: none; background: #fffdf6; }
+.unit-sheet-hint { color: #4a4130; }
+.unit-text summary { color: #7a2a12; }
 
 /* الفويس */
-.exam-audio { background: #0f1826; border-color: rgba(212, 175, 55, .18); }
-.exam-audio-hint { color: #8d97ab; }
-.exam-audio-reset { color: #e3c37a; }
+.exam-audio { background: transparent; border: 1px solid rgba(36, 31, 22, .3); border-radius: 0; }
+.exam-audio-hint { color: #4a4130; }
+.exam-audio-reset { color: #7a2a12; }
 </style>
-<style>html,body,#root{margin:0;min-height:100%;background:#090e17}body{background:radial-gradient(120% 60% at 50% -10%,#1b2a44 0%,#0e1626 45%,#090e17 100%) fixed,#090e17;color:#eef1f7;color-scheme:dark}</style>
+<style>html,body,#root{margin:0;min-height:100%;background:#f0e5c8}body{background:#f0e5c8 radial-gradient(rgba(120,95,50,.10) 1px,transparent 1px) 0 0/5px 5px;color:#241f16}</style>
 </head>
 <body>
 <div id="root"><p style="padding:24px;font-family:sans-serif;line-height:1.9">بيحمّل…</p></div>
@@ -286,9 +286,9 @@ try {
   }
 } catch (e) {}
 </script>
-<script>window.__V="61";</script>
-<script src="data-0.js?v=61"></script>
-<script src="app.js?v=61"></script>
+<script>window.__V="62";</script>
+<script src="data-0.js?v=62"></script>
+<script src="app.js?v=62"></script>
 <script>
 window.addEventListener('error', function (e) {
   var r = document.getElementById('root');
