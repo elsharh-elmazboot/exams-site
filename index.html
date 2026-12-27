@@ -137,6 +137,63 @@ body { background: var(--ds-page); }
 
 .exam-audio-fail { display: grid; gap: 8px; justify-items: start; }
 .exam-audio-fail .exam-btn { padding: 8px 14px; }
+
+/* ===== ورق دافي ===== */
+:root:root {
+  --ds-page: #f4eee3;
+  --ds-raised: #fbf7ef;
+  --ds-card: #fffdf8;
+  --ds-ink: #2a2521;
+  --ds-ink-2: #6f6455;
+  --ds-ink-4: #a99a86;
+  --ds-hairline: #e4d9c6;
+  --ds-teal: #7a5c2e;
+}
+body { background: #f4eee3; color: #2a2521; }
+.file-card { background: #fffdf8; border-color: #e4d9c6; }
+.exam-card { background: #fffdf8; border-color: #e4d9c6; border-radius: 16px; box-shadow: 0 1px 0 #e9dfcd; }
+.exam-card:hover { border-color: #cbb894; }
+.exam-card-name { font-size: 17px; }
+.exam-card-meta { color: #6f6455; }
+.file-title { font-size: 26px; letter-spacing: 0; }
+
+/* أرقام المواد على الرئيسية */
+.exam-list-subjects { counter-reset: idx; }
+.exam-list-subjects > li { counter-increment: idx; }
+.exam-list-subjects > li > .exam-card { position: relative; padding-inline-start: 48px; }
+.exam-list-subjects > li > .exam-card::before {
+  content: counter(idx, arabic-indic);
+  position: absolute; inset-inline-start: 14px; top: 15px;
+  width: 23px; height: 23px; border-radius: 50%;
+  background: #efe4cf; color: #7a5c2e;
+  font-size: 12px; font-weight: 700; line-height: 23px; text-align: center;
+}
+
+/* مسافات أهدى */
+main > * + * { margin-top: 18px; }
+.exam-lead, .exam-note { color: #6f6455; }
+
+/* الصح يفضل أخضر والغلط أحمر */
+.exam-tag { color: #a33a2a; }
+.exam-tag.is-answer, .exam-review li.is-ok .exam-tag { color: #2f6b4f; }
+.exam-card-done, .exam-card-score { color: #2f6b4f; }
+.unit-badge { color: #2f6b4f; background: rgba(47, 107, 79, .1); }
+.exam-opt[aria-pressed="true"] { border-color: #7a5c2e; box-shadow: inset 0 0 0 1px #7a5c2e; background: rgba(122, 92, 46, .08); }
+
+/* الفويس وأزرار الأجزاء */
+.exam-audio { border-color: #e4d9c6; background: #fffdf8; }
+.exam-audio-hint { color: #6f6455; }
+.exam-audio-reset { color: #7a5c2e; }
+.exam-parts { margin-top: 2px; display: grid; gap: 8px; }
+.exam-parts-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.exam-part { font: inherit; font-size: 13px; font-weight: 600; min-height: 38px; padding: 0 13px; border: 1px solid #e4d9c6; border-radius: 999px; background: #fbf7ef; color: #2a2521; cursor: pointer; }
+.exam-part:hover { border-color: #cbb894; }
+.exam-part.is-on { background: #7a5c2e; border-color: #7a5c2e; color: #fffdf8; }
+.exam-parts-name { margin: 0; font-size: 12px; line-height: 1.7; color: #6f6455; }
+
+/* تنفّس بين الأقسام */
+.file-group + .file-group { margin-top: 26px; }
+.file-group-heading { margin-block-end: 10px; }
 </style>
 <style>html,body,#root{margin:0;min-height:100%}body{background:#f7f6f3}</style>
 </head>
