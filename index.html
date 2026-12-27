@@ -188,95 +188,95 @@ main > * + * { margin-top: 18px; }
 .exam-audio-hint { color: #6f6455; }
 .exam-audio-reset { color: #7a5c2e; }
 
-/* ===== ورق دافي هادي — نفس شكل الرترو ===== */
+/* ===== أزرق وأسود — نفس شكل الرترو ===== */
 :root:root {
-  --ds-page: #f5f4f0;
-  --ds-raised: #fbfaf7;
+  --ds-page: #0f1319;
+  --ds-raised: #151b23;
   --ds-card: transparent;
-  --ds-ink: #2a2521;
-  --ds-ink-2: #6f6455;
-  --ds-ink-4: #a99a86;
-  --ds-hairline: #e6e3da;
-  --ds-teal: #7a5c2e;
-  --ds-red: #a33a2a;
+  --ds-ink: #eaf0f7;
+  --ds-ink-2: #a7b3c2;
+  --ds-ink-4: #6f7b8a;
+  --ds-hairline: rgba(111, 179, 242, .22);
+  --ds-teal: #6fb3f2;
+  --ds-red: #f07a6a;
 }
 body {
-  background: #f5f4f0;
-  color: #2a2521;
+  background: #0f1319;
+  color: #eaf0f7;
   font-family: "Noto Kufi Arabic", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
-.file-card { background: transparent; border: 3px double #d8d3c6; border-radius: 0; }
-.file-title, h1 { font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; color: #2a2521; font-size: 32px; line-height: 1.18; font-weight: 700; }
-h2 { font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; color: #2a2521; font-size: 16px; font-weight: 700; letter-spacing: 2px; border-top: 1px solid #d8d3c6; border-bottom: 1px solid #d8d3c6; padding: 6px 0; text-align: center; }
-h3 { font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; color: #2a2521; }
+.file-card { background: transparent; border: 3px double #3f6f9c; border-radius: 0; }
+.file-title, h1 { font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; color: #8ec5f7; font-size: 32px; line-height: 1.18; font-weight: 700; }
+h2 { font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; color: #8ec5f7; font-size: 16px; font-weight: 700; letter-spacing: 2px; border-top: 1px solid #3f6f9c; border-bottom: 1px solid #3f6f9c; padding: 6px 0; text-align: center; }
+h3 { font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; color: #bcd9f5; }
 
 /* العناصر: مفيش كروت ولا ظلال، خطوط رفيعة بس */
-.exam-card { background: transparent; border: 0; border-bottom: 1px solid #e6e3da; border-radius: 0; box-shadow: none; color: #2a2521; padding: 14px 2px 13px; }
-.exam-card:hover { border-bottom-color: #d8d3c6; }
-.exam-card-name { font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; color: #2a2521; font-size: 20px; font-weight: 700; }
-.exam-card-meta { color: #7a5c2e; font-size: 12px; letter-spacing: 1px; font-weight: 600; }
-.exam-card.is-soon { background: transparent; color: #a99a86; }
-.exam-card.is-done { border-bottom-color: #2f6b4f; }
-.exam-card.is-missed { background: transparent; border-bottom-color: #a33a2a; }
-.exam-card.is-missed .exam-card-name { color: #a33a2a; }
-.exam-card-done, .exam-card-score { color: #2f6b4f; }
-.exam-list-subjects > li > .exam-card::before { background: transparent; border: 0; color: #7a5c2e; font-family: "Noto Naskh Arabic", Georgia, serif; font-size: 15px; font-weight: 700; width: 20px; height: 20px; line-height: 20px; top: 17px; }
+.exam-card { background: transparent; border: 0; border-bottom: 1px solid rgba(111, 179, 242, .22); border-radius: 0; box-shadow: none; color: #eaf0f7; padding: 14px 2px 13px; }
+.exam-card:hover { border-bottom-color: #6fb3f2; }
+.exam-card-name { font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; color: #eaf0f7; font-size: 20px; font-weight: 700; }
+.exam-card-meta { color: #6fb3f2; font-size: 12px; letter-spacing: 1px; font-weight: 600; }
+.exam-card.is-soon { background: transparent; color: #6f7b8a; }
+.exam-card.is-done { border-bottom-color: #5fd0a0; }
+.exam-card.is-missed { background: transparent; border-bottom-color: #f07a6a; }
+.exam-card.is-missed .exam-card-name { color: #f07a6a; }
+.exam-card-done, .exam-card-score { color: #5fd0a0; }
+.exam-list-subjects > li > .exam-card::before { background: transparent; border: 0; color: #6fb3f2; font-family: "Noto Naskh Arabic", Georgia, serif; font-size: 15px; font-weight: 700; width: 20px; height: 20px; line-height: 20px; top: 17px; }
 
 /* الرئيسية */
 .hd-hero { text-align: center; margin: 6px 0 18px; }
-.hd-kicker { margin: 0 0 6px; font-size: 12px; letter-spacing: 2px; color: #7a5c2e; }
-.hd-title { margin: 0; font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; font-size: 40px; line-height: 1.15; font-weight: 700; color: #2a2521; }
-.hd-sub { margin: 8px 0 0; font-size: 12px; letter-spacing: .5px; color: #6f6455; }
-.hd-note { background: transparent; border: 0; border-top: 3px double #d8d3c6; border-bottom: 1px solid #e6e3da; border-radius: 0; padding: 14px 2px; }
-.hd-note h3 { margin: 0 0 10px; font-size: 17px; font-weight: 700; color: #2a2521; text-align: right !important; }
-.hd-note p { margin: 0 0 10px; font-size: 13.5px; line-height: 1.95; color: #4a4038; text-align: right !important; }
+.hd-kicker { margin: 0 0 6px; font-size: 12px; letter-spacing: 2px; color: #6fb3f2; }
+.hd-title { margin: 0; font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; font-size: 40px; line-height: 1.15; font-weight: 700; color: #8ec5f7; }
+.hd-sub { margin: 8px 0 0; font-size: 12px; letter-spacing: .5px; color: #a7b3c2; }
+.hd-note { background: transparent; border: 0; border-top: 3px double #3f6f9c; border-bottom: 1px solid rgba(111, 179, 242, .22); border-radius: 0; padding: 14px 2px; }
+.hd-note h3 { margin: 0 0 10px; font-size: 17px; font-weight: 700; color: #8ec5f7; text-align: right !important; }
+.hd-note p { margin: 0 0 10px; font-size: 13.5px; line-height: 1.95; color: #c3ccd8; text-align: right !important; }
 .hd-note p:last-child { margin-bottom: 0; }
-.hd-sec { margin: 4px 0 0; color: #6f6455; }
+.hd-sec { margin: 4px 0 0; color: #a7b3c2; }
 .hd-list { margin-top: 0; }
 
 /* صفحة المادة والنموذج */
-.exam-lead, .exam-note { color: #6f6455; }
-.exam-bar { color: #6f6455; }
-.exam-model { color: #7a5c2e; font-weight: 700; }
-.exam-quit { color: #6f6455; }
-.exam-back a, .exam-backbtn { color: #6f6455; }
-.exam-backbtn:hover { color: #7a5c2e; }
-.exam-progress { height: 2px; background: #e6e3da; border-radius: 0; }
-.exam-progress span { background: #7a5c2e; }
-.exam-q { color: #2a2521; font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; font-size: 19px; }
-.exam-opt { background: transparent; border: 1px solid #e0ddd4; border-radius: 0; color: #2a2521; }
-.exam-opt[aria-pressed="true"] { border-color: #7a5c2e; box-shadow: inset 0 0 0 1.5px #7a5c2e; background: rgba(122, 92, 46, .08); }
-.exam-btn { background: transparent; border: 1px solid #d8d3c6; border-radius: 0; color: #2a2521; }
-.exam-btn.is-primary { background: #2a2521; border-color: #2a2521; color: #fbfaf7; font-weight: 700; }
-.exam-btn:disabled { color: #a99a86; border-color: #e6e3da; }
-.exam-warn { color: #a33a2a; }
-.exam-score { font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; color: #2a2521; font-size: 38px; font-weight: 700; }
-.exam-review li { border-top: 1px solid #e6e3da; }
-.exam-line { color: #2a2521; }
-.exam-tag { color: #a33a2a; font-weight: 700; }
-.exam-tag.is-answer, .exam-review li.is-ok .exam-tag { color: #2f6b4f; }
-.exam-why { color: #6f6455; }
+.exam-lead, .exam-note { color: #a7b3c2; }
+.exam-bar { color: #a7b3c2; }
+.exam-model { color: #8ec5f7; font-weight: 700; }
+.exam-quit { color: #a7b3c2; }
+.exam-back a, .exam-backbtn { color: #a7b3c2; }
+.exam-backbtn:hover { color: #8ec5f7; }
+.exam-progress { height: 2px; background: rgba(255, 255, 255, .12); border-radius: 0; }
+.exam-progress span { background: #6fb3f2; }
+.exam-q { color: #f2f6fb; font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; font-size: 19px; }
+.exam-opt { background: transparent; border: 1px solid rgba(111, 179, 242, .28); border-radius: 0; color: #eaf0f7; }
+.exam-opt[aria-pressed="true"] { border-color: #6fb3f2; box-shadow: inset 0 0 0 1.5px #6fb3f2; background: rgba(111, 179, 242, .12); }
+.exam-btn { background: transparent; border: 1px solid #3d5a78; border-radius: 0; color: #eaf0f7; }
+.exam-btn.is-primary { background: #6fb3f2; border-color: #6fb3f2; color: #0b1016; font-weight: 700; }
+.exam-btn:disabled { color: #5f6a78; border-color: rgba(111, 179, 242, .15); }
+.exam-warn { color: #f07a6a; }
+.exam-score { font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; color: #8ec5f7; font-size: 38px; font-weight: 700; }
+.exam-review li { border-top: 1px solid rgba(111, 179, 242, .2); }
+.exam-line { color: #e2e9f2; }
+.exam-tag { color: #f07a6a; font-weight: 700; }
+.exam-tag.is-answer, .exam-review li.is-ok .exam-tag { color: #5fd0a0; }
+.exam-why { color: #a7b3c2; }
 
 /* الوحدات */
-.unit-badge { color: #7a5c2e; background: transparent; border: 1px solid #e0ddd4; border-radius: 0; padding: 2px 8px; }
-.unit-count { color: #a99a86; }
-.unit-summary { background: transparent; border: 1px solid #e6e3da; border-radius: 0; }
-.exam-summary-line { color: #2a2521; }
-.unit-sheet { border: 1px solid #e6e3da; border-radius: 0; box-shadow: none; background: #fdfcfa; }
-.unit-sheet-hint { color: #6f6455; }
-.unit-text summary { color: #7a5c2e; }
+.unit-badge { color: #8ec5f7; background: transparent; border: 1px solid rgba(111, 179, 242, .4); border-radius: 0; padding: 2px 8px; }
+.unit-count { color: #6f7b8a; }
+.unit-summary { background: transparent; border: 1px solid rgba(111, 179, 242, .22); border-radius: 0; }
+.exam-summary-line { color: #e2e9f2; }
+.unit-sheet { border: 1px solid rgba(111, 179, 242, .25); border-radius: 0; box-shadow: none; background: #151b23; }
+.unit-sheet-hint { color: #a7b3c2; }
+.unit-text summary { color: #8ec5f7; }
 
 /* الفويس */
-.exam-audio { background: transparent; border: 1px solid #e6e3da; border-radius: 0; }
-.exam-audio-hint { color: #6f6455; }
-.exam-audio-reset { color: #7a5c2e; }
+.exam-audio { background: transparent; border: 1px solid rgba(111, 179, 242, .25); border-radius: 0; }
+.exam-audio-hint { color: #a7b3c2; }
+.exam-audio-reset { color: #8ec5f7; }
 
 /* آية أو حديث في صفحة */
 .dhikr { margin: 18px 0 6px; text-align: center; }
-.dhikr-text { display: block; font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; font-size: 16px; line-height: 2; color: #2a2521; }
-.dhikr-src { display: block; margin-top: 4px; font-size: 11.5px; letter-spacing: .3px; color: #a99a86; }
+.dhikr-text { display: block; font-family: "Noto Naskh Arabic", "Amiri", Georgia, serif; font-size: 16px; line-height: 2; color: #eaf0f7; }
+.dhikr-src { display: block; margin-top: 4px; font-size: 11.5px; letter-spacing: .3px; color: #7c8794; }
 </style>
-<style>html,body,#root{margin:0;min-height:100%;background:#f5f4f0}body{background:#f5f4f0;color:#2a2521}</style>
+<style>html,body,#root{margin:0;min-height:100%;background:#0f1319}body{background:#0f1319;color:#eaf0f7}</style>
 </head>
 <body>
 <div id="root"><p style="padding:24px;font-family:sans-serif;line-height:1.9">بيحمّل…</p></div>
@@ -291,9 +291,9 @@ try {
   }
 } catch (e) {}
 </script>
-<script>window.__V="66";</script>
-<script src="data-0.js?v=66"></script>
-<script src="app.js?v=66"></script>
+<script>window.__V="67";</script>
+<script src="data-0.js?v=67"></script>
+<script src="app.js?v=67"></script>
 <script>
 window.addEventListener('error', function (e) {
   var r = document.getElementById('root');
